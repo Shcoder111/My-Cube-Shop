@@ -45,7 +45,7 @@ print("First letter of my Rubix cube(GAN 11M pro)", rubix_cube_name[0])
 
 price_a = 50
 
-price_b = 45
+price_b = 100
 
 print("Before: $", price_a, "and $", price_b)
 
